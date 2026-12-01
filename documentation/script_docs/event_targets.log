@@ -953,6 +953,12 @@ Requires Data: yes
 Input Scopes: country
 Output Scopes: value
 
+### ai_become_subject_value
+Scope to AI desire of target country to become a subject of scope country (example: value = ai_become_subject_value:root)
+Requires Data: yes
+Input Scopes: country
+Output Scopes: value
+
 ### ai_gdp_comparison
 Scope to comparative GDP between two countries (example: value = ai_army_comparison:root)
 Requires Data: yes

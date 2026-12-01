@@ -6,6 +6,7 @@ Fields
 - rank: Integer. Order of the tier; must be 0,1..n with no gaps or duplicates.
 - min_involvement: Fixed-point. Inclusive lower bound of the tier.
 - max_involvement: Fixed-point. Exclusive upper bound for all tiers except the last, which is inclusive.
+- neighbor_involvement: Fixed-point. Target involvement this tier generates in each adjacent land strategic region. A region only takes the highest value among its neighbors. Default 0.
 - state_modifier: Optional modifier applied to each state in the strategic region when this tier is active.
 - colonization: <yes/no> If yes, the country can colonize states in this strategic region when this tier is active. Default no.
 - on_activate: Optional effect block executed when this tier becomes active (after leaving the previous tier).

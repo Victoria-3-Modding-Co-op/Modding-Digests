@@ -1562,6 +1562,12 @@ Expected Scope: none
 
 --------------------
 
+separatist_arms_caches_remove_on_state_lost:
+From Code: No
+Expected Scope: none
+
+--------------------
+
 exiles_yearly_events:
 From Code: No
 Expected Scope: country

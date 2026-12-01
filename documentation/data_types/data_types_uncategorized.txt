@@ -18967,6 +18967,12 @@ Return type: bool
 
 -----------------------
 
+BuildingBrowserBuildingTypeItem.IsAlwaysPrivatized
+Definition type: Function
+Return type: bool
+
+-----------------------
+
 BuildingBrowserBuildingTypeItem.RemoveAllPrivatization
 Definition type: Function
 Return type: Command
@@ -18998,6 +19004,12 @@ Return type: Command
 -----------------------
 
 BuildingBrowserBuildingTypeItem.ToggleAllSubsidies
+Definition type: Function
+Return type: Command
+
+-----------------------
+
+BuildingBrowserBuildingTypeItem.ToggleAlwaysPrivatization
 Definition type: Function
 Return type: Command
 
@@ -19104,6 +19116,36 @@ Return type: [unregistered]
 
 -----------------------
 
+BuildingBrowserPanel.GetBulkActionNumActive( Arg0 )
+Definition type: Function
+Return type: int32
+
+-----------------------
+
+BuildingBrowserPanel.GetBulkActionNumBuildings( Arg0 )
+Definition type: Function
+Return type: int32
+
+-----------------------
+
+BuildingBrowserPanel.GetBulkActionNumEligible( Arg0 )
+Definition type: Function
+Return type: int32
+
+-----------------------
+
+BuildingBrowserPanel.GetBulkActionUnavailableReason( Arg0 )
+Definition type: Function
+Return type: CString
+
+-----------------------
+
+BuildingBrowserPanel.GetBulkAlwaysPrivatizationTypesDesc
+Definition type: Function
+Return type: CString
+
+-----------------------
+
 BuildingBrowserPanel.GetCountry
 Definition type: Function
 Return type: [unregistered]
@@ -19164,6 +19206,24 @@ Return type: bool
 
 -----------------------
 
+BuildingBrowserPanel.IsBulkActionAllActive( Arg0 )
+Definition type: Function
+Return type: bool
+
+-----------------------
+
+BuildingBrowserPanel.IsBulkActionNoneActive( Arg0 )
+Definition type: Function
+Return type: bool
+
+-----------------------
+
+BuildingBrowserPanel.IsBulkAlwaysPrivatized
+Definition type: Function
+Return type: bool
+
+-----------------------
+
 BuildingBrowserPanel.IsFilterNo( Arg0 )
 Definition type: Function
 Return type: bool
@@ -19218,6 +19278,12 @@ Return type: void
 
 -----------------------
 
+BuildingBrowserPanel.StartBulkAlwaysPrivatization
+Definition type: Function
+Return type: Command
+
+-----------------------
+
 BuildingBrowserPanel.StateFilterAreNoStatesShown
 Definition type: Function
 Return type: bool
@@ -19254,6 +19320,24 @@ Return type: bool
 
 -----------------------
 
+BuildingBrowserPanel.StopBulkAlwaysPrivatization
+Definition type: Function
+Return type: Command
+
+-----------------------
+
+BuildingBrowserPanel.ToggleBulkAction( Arg0 )
+Definition type: Function
+Return type: Command
+
+-----------------------
+
+BuildingBrowserPanel.ToggleBulkPrivatizationMenu( Arg0 )
+Definition type: Function
+Return type: void
+
+-----------------------
+
 BuildingBrowserPanel.ToggleExpandBuildingType( Arg0 )
 Definition type: Function
 Return type: void
@@ -19263,6 +19347,18 @@ Return type: void
 BuildingBrowserPanel.ToggleGroupedByBuildingType
 Definition type: Function
 Return type: void
+
+-----------------------
+
+BuildingBrowserPanel.TurnOffBulkAction( Arg0 )
+Definition type: Function
+Return type: Command
+
+-----------------------
+
+BuildingBrowserPanel.TurnOnBulkAction( Arg0 )
+Definition type: Function
+Return type: Command
 
 -----------------------
 
@@ -24938,6 +25034,76 @@ Return type: void
 
 -----------------------
 
+ConstructionAmountMenu
+Definition type: Type
+
+-----------------------
+
+ConstructionAmountMenu.AccessBottomItems
+Definition type: Function
+Return type: [unregistered]
+
+-----------------------
+
+ConstructionAmountMenu.AccessSelf
+Definition type: Function
+Return type: [unregistered]
+
+-----------------------
+
+ConstructionAmountMenu.AccessTopItems
+Definition type: Function
+Return type: [unregistered]
+
+-----------------------
+
+ConstructionAmountMenu.GetTitle
+Definition type: Function
+Return type: CString
+
+-----------------------
+
+ConstructionAmountMenu.Self
+Definition type: Function
+Return type: [unregistered]
+
+-----------------------
+
+ConstructionAmountMenuItem
+Definition type: Type
+
+-----------------------
+
+ConstructionAmountMenuItem.AccessSelf
+Definition type: Function
+Return type: [unregistered]
+
+-----------------------
+
+ConstructionAmountMenuItem.GetAmount
+Definition type: Function
+Return type: int32
+
+-----------------------
+
+ConstructionAmountMenuItem.GetCommand
+Definition type: Function
+Return type: Command
+
+-----------------------
+
+ConstructionAmountMenuItem.GetTooltip
+Definition type: Function
+Return type: CString
+
+-----------------------
+
+ConstructionAmountMenuItem.Self
+Definition type: Function
+Return type: [unregistered]
+
+-----------------------
+
 ConstructionPanel
 Definition type: Type
 
@@ -24976,6 +25142,18 @@ Return type: int32
 ConstructionPanel.AccessSelf
 Definition type: Function
 Return type: [unregistered]
+
+-----------------------
+
+ConstructionPanel.ClearFilteredConstructionQueue
+Definition type: Function
+Return type: Command
+
+-----------------------
+
+ConstructionPanel.GetClearFilteredConstructionQueueInvalidDesc
+Definition type: Function
+Return type: CString
 
 -----------------------
 
@@ -27953,6 +28131,24 @@ Return type: CFixedPoint
 Country.GetGDP
 Definition type: Function
 Return type: CFixedPoint
+
+-----------------------
+
+Country.GetGDPChangeOverPastYear
+Definition type: Function
+Return type: CFixedPoint
+
+-----------------------
+
+Country.GetGDPGrowthOverPastYear
+Definition type: Function
+Return type: CFixedPoint
+
+-----------------------
+
+Country.GetGDPGrowthRanking
+Definition type: Function
+Return type: CString
 
 -----------------------
 
@@ -31502,6 +31698,12 @@ Return type: [unregistered]
 
 -----------------------
 
+Country.HandToAI
+Definition type: Function
+Return type: Command
+
+-----------------------
+
 Country.HasAccessToFriendlyPort( Arg0 )
 Definition type: Function
 Return type: bool
@@ -31797,6 +31999,12 @@ Return type: bool
 -----------------------
 
 Country.HasTimedModifier( Arg0 )
+Definition type: Function
+Return type: bool
+
+-----------------------
+
+Country.HasYearOfGDPHistory
 Definition type: Function
 Return type: bool
 
@@ -32103,6 +32311,12 @@ Return type: bool
 -----------------------
 
 Country.IsTaxingAnyGood
+Definition type: Function
+Return type: bool
+
+-----------------------
+
+Country.IsVacatedByPlayer
 Definition type: Function
 Return type: bool
 
@@ -47164,6 +47378,12 @@ Return type: CString
 
 -----------------------
 
+InterestTierType.GetNeighborInvolvementDesc
+Definition type: Function
+Return type: CString
+
+-----------------------
+
 InterestTierType.GetOnActivateEffectDesc( Arg0, Arg1 )
 Definition type: Function
 Return type: CString
@@ -53454,6 +53674,12 @@ Return type: CFixedPoint
 Market.GetRelativeImportAdvantageDesc( Arg0 )
 Definition type: Function
 Return type: CString
+
+-----------------------
+
+Market.GetStraits
+Definition type: Function
+Return type: [unregistered]
 
 -----------------------
 
@@ -70049,6 +70275,18 @@ Return type: void
 
 -----------------------
 
+RightClickMenuManager.IsConstructionAmountMenuOpen
+Definition type: Function
+Return type: bool
+
+-----------------------
+
+RightClickMenuManager.IsConstructionAmountMenuOpenFor( Arg0 )
+Definition type: Function
+Return type: bool
+
+-----------------------
+
 RightClickMenuManager.IsImportantActionsListOpen
 Definition type: Function
 Return type: bool
@@ -70289,6 +70527,12 @@ Return type: void
 
 -----------------------
 
+RightClickMenuManager.ToggleConstructionAmountMenu( Arg0, Arg1 )
+Definition type: Function
+Return type: void
+
+-----------------------
+
 RightClickMenuManager.ToggleCountryRetrofitActions( Arg0, Arg1 )
 Definition type: Function
 Return type: void
@@ -70356,6 +70600,12 @@ Return type: void
 -----------------------
 
 RightClickMenuManager.ToggleMarketStarvationStatesFilter( Arg0, Arg1 )
+Definition type: Function
+Return type: void
+
+-----------------------
+
+RightClickMenuManager.ToggleMilitaryConstructionAmountMenu( Arg0, Arg1, Arg2, Arg3 )
 Definition type: Function
 Return type: void
 
@@ -80741,6 +80991,12 @@ Return type: [unregistered]
 Strait.GetFirstState
 Definition type: Function
 Return type: [unregistered]
+
+-----------------------
+
+Strait.GetIDString
+Definition type: Function
+Return type: CString
 
 -----------------------
 
