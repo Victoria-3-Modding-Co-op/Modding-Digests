@@ -46,3 +46,4 @@ The repository contains all official [documentation files](documentation) of the
 - [1.15.0](1.15.0/discord.md)
 - [1.15.1](1.15.1/discord.md)
 - [1.15.2](1.15.2/discord.md)
+- [1.15.3](1.15.3/discord.md)
